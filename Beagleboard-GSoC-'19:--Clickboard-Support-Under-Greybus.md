@@ -159,6 +159,8 @@ sudo rmclick rtc6 (clickname) p1 (portname :p1 ,p2 ,p3 ,p4)
 ```
 
 ![rmclick](https://user-images.githubusercontent.com/37137606/63647210-74516500-c73b-11e9-8c1f-42bf812630b2.JPG)
+<br>
+* ``` Note``` : Users may need to disable HDMI Audio and Video for freeing the Mikorbus port pins used by HDMI, See [U-Boot_Disable_on-board_devices](https://elinux.org/Beagleboard:BeagleBoneBlack_Debian#U-Boot_Disable_on-board_devices)
 
 ## How it works
 ### Loading a Click board
