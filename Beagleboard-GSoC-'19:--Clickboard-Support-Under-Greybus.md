@@ -384,7 +384,15 @@ The version of bonescript with the following changes can be tried out by :
 
 ![makecode2](https://user-images.githubusercontent.com/37137606/63647751-92bb5e80-c743-11e9-9c1b-b6958ccdbbd3.JPG)
 
-
+### Installing and Setting Up a local Beaglebone Makecode server
+```
+sudo npm install -g pxt
+git clone https://github.com/vaishnav98/pxt-beaglebone.git
+cd pxt-beaglebone
+npm install
+npm run build
+pxt serve
+```
 
 ## Known Issues
 
