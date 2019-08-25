@@ -390,7 +390,6 @@ sudo npm install -g pxt
 git clone https://github.com/vaishnav98/pxt-beaglebone.git
 cd pxt-beaglebone
 npm install
-npm run build
 pxt serve
 ```
 
