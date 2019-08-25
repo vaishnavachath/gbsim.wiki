@@ -67,17 +67,21 @@ This section contains the Vendor and Product String definitions : ```vendor-stri
 | -------------  | -------------  | 
 | CONTROL  | 0x00  |
 | GPIO | 0x02 | 
-| CONTROL  | 0x00  |
-| GPIO | 0x02 | 
-| CONTROL  | 0x00  |
-| GPIO | 0x02 | 
-| CONTROL  | 0x00  |
-| GPIO | 0x02 | 
-| CONTROL  | 0x00  |
-| GPIO | 0x02 | 
+| I2C  | 0x03  |
+| UART| 0x04 | 
+| HID  | 0x05  |
+| USB | 0x06 | 
+| SDIO  | 0x07  |
+| POWER_SUPPLY| 0x08 | 
+| PWM  | 0x09  |
+| SPI | 0x0b |
+| DISPLAY | 0x0c |
 
 ### Greybus Classes
 | Class | Value | 
 | -------------  | -------------  | 
-| Analog  | P2_35  |
-| Reset | P2_33 | 
+| CONTROL | 0x00  |
+| HID | 0x05 | 
+| POWER_SUPPLY | 0x05 | 
+| **BRIDGED_PHY** | **0x0a** | 
+| DISPLAY | 0x0c | 
