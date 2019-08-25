@@ -387,7 +387,7 @@ The version of bonescript with the following changes can be tried out by :
 
 * GBSIM Exit Issue : The Greybus Simulator when interrupted does not exit cleanly ([GBSIM ISSUE #3](https://github.com/vaishnav98/gbsim/issues/3))
 * Two Clicks both of the display category or platform category will not work together, currently separate kernel modules like [fbtft_device](https://github.com/beagleboard/linux/blob/4.14/drivers/staging/fbtft/fbtft_device.c) and [mikrobus_device](https://github.com/vaishnav98/mikrobus_device) are used to instantiate the devices with additional platform data which can handle only a single device at a time
-* Beaglebone Black Mikrobus Cape Port 3 and 4 does not work for SPI Clicks, these ports has GPIOs as SPI_CS and thus requires a separate device tree overlay for the corresponding spidev entries to appear.
+* Beaglebone Black Mikrobus Cape Port 4 does not work for SPI Clicks, these ports has GPIOs as SPI_CS and thus requires a separate device tree overlay for the corresponding spidev entries to appear.
 
 ## Conclusion
 
