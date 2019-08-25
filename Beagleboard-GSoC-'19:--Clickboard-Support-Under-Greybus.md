@@ -261,8 +261,7 @@ protocol = 0x0b
 class = 0x0a
  
  ```
-For adding support for new SPI clicks without additional platform data , a new manifest needs to be made from the above template where the `string-decriptor 2` property should match the device driver corresponding to the clickboard (here mmc_spi corresponds to the driver for the microSD click), the newly created manifests should be saved under the manifests/ directory where the name of the manifest file should be same as the click name
-
+For adding support for new SPI clicks without additional platform data , a new manifest needs to be made from the above template where the `string-decriptor 2` property should match the device driver corresponding to the clickboard (here mmc_spi corresponds to the driver for the microSD click), the newly created manifests should be saved under the manifests/ directory where the name of the manifest file should be same as the click name.To know more about greybus manifests see : [Greybus Manifests](https://github.com/vaishnav98/gbsim/wiki/Greybus-Manifests)
 
 ### Adding Support for SPI based Display Click
 
