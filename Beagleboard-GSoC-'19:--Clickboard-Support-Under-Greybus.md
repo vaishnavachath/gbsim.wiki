@@ -102,6 +102,7 @@ The ```manifesto``` utility is used to create greybus manifest blobs(.mnfb) from
 For installing the utilities, generating the reuqired manifest blobs and adding the insclick/rmclick CLI to path : 
 ```
 git clone https://github.com/vaishnav98/manifesto.git
+cd manifesto
 sudo sh install.sh
 ```
 #### Creating a Manifest Blob
