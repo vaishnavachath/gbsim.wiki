@@ -160,6 +160,11 @@ sudo rmclick rtc6 (clickname) p1 (portname :p1 ,p2 ,p3 ,p4)
 ![rmclick](https://user-images.githubusercontent.com/37137606/63647210-74516500-c73b-11e9-8c1f-42bf812630b2.JPG)
 
 ## How it works
+### Loading a Click board
+![insblock](https://user-images.githubusercontent.com/37137606/63648402-f26a3780-c74c-11e9-91c2-5a37376fa0ce.jpg)
+### Unloading a Click board
+![rmclickblock](https://user-images.githubusercontent.com/37137606/63648404-f4cc9180-c74c-11e9-8afa-29435f3d485b.jpg)
+
 ## Adding Support for new Clicks
 Adding support for new click board normally requires the addition of the click data under clicks.json and creating a new manifest(only for simple SPI based clicks), some example entries for SPI and I2C based clicks are explained below :
 
