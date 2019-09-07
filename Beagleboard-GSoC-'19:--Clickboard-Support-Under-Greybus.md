@@ -9,7 +9,7 @@ This is a Google Summer of Code 2019 project under BeagleBoard.org Foundation ai
 **Mentors** : Jason Kridner,  Ravi Kumar Prasad <br>
 **GSoC Project Page** : https://summerofcode.withgoogle.com/projects/#5996499987595264 <br>
 **Project Blog** : https://vaishnav98.github.io/GSoC19/ <br>
-**Project Final Video** : TBA <br>
+**Project Final Video** : https://youtu.be/RWBzyHNetOE <br>
 **Project Intro Video** : https://www.youtube.com/watch?v=QtzHhAFE0SE <br>
 
 
